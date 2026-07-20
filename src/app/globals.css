@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: radial-gradient(circle at top, #f3f0ff 0%, #faf7f2 45%, #faf7f2 100%);
+}
+
+::selection {
+  background: #d9d5ff;
+}
